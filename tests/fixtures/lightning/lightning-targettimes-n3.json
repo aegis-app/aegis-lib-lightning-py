@@ -1,0 +1,45 @@
+[
+  {"basetime": "20261202212000", "validtime": "20261202222000", "elements": ["thns", "thns_nd", "trns", "trns_nd"]}
+ ,{"basetime": "20261202212000", "validtime": "20261202221000", "elements": ["thns", "thns_nd", "trns", "trns_nd"]}
+ ,{"basetime": "20261202212000", "validtime": "20261202220000", "elements": ["thns", "thns_nd", "trns", "trns_nd"]}
+ ,{"basetime": "20261202212000", "validtime": "20261202215000", "elements": ["thns", "thns_nd", "trns", "trns_nd"]}
+ ,{"basetime": "20261202212000", "validtime": "20261202214000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "slmcs_fcst","slmcs_unify","slmcs_unifyfcst"]}
+ ,{"basetime": "20261202212000", "validtime": "20261202213000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "slmcs_fcst","slmcs_unify","slmcs_unifyfcst"]}
+ ,{"basetime": "20261202212000", "validtime": "20261202212000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs","slmcs_fcst","slmcs_unify","slmcs_unifyfcst"]}
+ ,{"basetime": "20261202211500", "validtime": "20261202211500", "elements": ["liden"]}
+ ,{"basetime": "20261202211000", "validtime": "20261202211000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202210500", "validtime": "20261202210500", "elements": ["liden"]}
+ ,{"basetime": "20261202210000", "validtime": "20261202210000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202205500", "validtime": "20261202205500", "elements": ["liden"]}
+ ,{"basetime": "20261202205000", "validtime": "20261202205000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202204500", "validtime": "20261202204500", "elements": ["liden"]}
+ ,{"basetime": "20261202204000", "validtime": "20261202204000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202203500", "validtime": "20261202203500", "elements": ["liden"]}
+ ,{"basetime": "20261202203000", "validtime": "20261202203000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202202500", "validtime": "20261202202500", "elements": ["liden"]}
+ ,{"basetime": "20261202202000", "validtime": "20261202202000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202201500", "validtime": "20261202201500", "elements": ["liden"]}
+ ,{"basetime": "20261202201000", "validtime": "20261202201000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202200500", "validtime": "20261202200500", "elements": ["liden"]}
+ ,{"basetime": "20261202200000", "validtime": "20261202200000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202195500", "validtime": "20261202195500", "elements": ["liden"]}
+ ,{"basetime": "20261202195000", "validtime": "20261202195000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202194500", "validtime": "20261202194500", "elements": ["liden"]}
+ ,{"basetime": "20261202194000", "validtime": "20261202194000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202193500", "validtime": "20261202193500", "elements": ["liden"]}
+ ,{"basetime": "20261202193000", "validtime": "20261202193000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202192500", "validtime": "20261202192500", "elements": ["liden"]}
+ ,{"basetime": "20261202192000", "validtime": "20261202192000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202191500", "validtime": "20261202191500", "elements": ["liden"]}
+ ,{"basetime": "20261202191000", "validtime": "20261202191000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202190500", "validtime": "20261202190500", "elements": ["liden"]}
+ ,{"basetime": "20261202190000", "validtime": "20261202190000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202185500", "validtime": "20261202185500", "elements": ["liden"]}
+ ,{"basetime": "20261202185000", "validtime": "20261202185000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202184500", "validtime": "20261202184500", "elements": ["liden"]}
+ ,{"basetime": "20261202184000", "validtime": "20261202184000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202183500", "validtime": "20261202183500", "elements": ["liden"]}
+ ,{"basetime": "20261202183000", "validtime": "20261202183000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+ ,{"basetime": "20261202182500", "validtime": "20261202182500", "elements": ["liden"]}
+ ,{"basetime": "20261202182000", "validtime": "20261202182000", "elements": ["thns", "thns_nd", "trns", "trns_nd", "amds_rain10m", "liden", "slmcs", "slmcs_fcst", "slmcs_unify", "slmcs_unifyfcst"]}
+]

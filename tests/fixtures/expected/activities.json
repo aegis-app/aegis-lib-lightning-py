@@ -1,0 +1,105 @@
+[
+  {
+    "prefCode": "34",
+    "prefName": "広島県",
+    "maxLevel": 1,
+    "municipalities": [
+      {
+        "code": "34202",
+        "name": "呉市",
+        "maxLevel": 1,
+        "meshCount": 17
+      }
+    ],
+    "meshCount": 17,
+    "levelCounts": {
+      "1": 17
+    }
+  },
+  {
+    "prefCode": "35",
+    "prefName": "山口県",
+    "maxLevel": 1,
+    "municipalities": [
+      {
+        "code": "35202",
+        "name": "宇部市",
+        "maxLevel": 1,
+        "meshCount": 16
+      },
+      {
+        "code": "35203",
+        "name": "山口市",
+        "maxLevel": 1,
+        "meshCount": 2
+      },
+      {
+        "code": "35216",
+        "name": "山陽小野田市",
+        "maxLevel": 1,
+        "meshCount": 2
+      }
+    ],
+    "meshCount": 19,
+    "levelCounts": {
+      "1": 19
+    }
+  },
+  {
+    "prefCode": "38",
+    "prefName": "愛媛県",
+    "maxLevel": 1,
+    "municipalities": [
+      {
+        "code": "38201",
+        "name": "松山市",
+        "maxLevel": 1,
+        "meshCount": 2
+      }
+    ],
+    "meshCount": 2,
+    "levelCounts": {
+      "1": 2
+    }
+  },
+  {
+    "prefCode": "42",
+    "prefName": "長崎県",
+    "maxLevel": 1,
+    "municipalities": [
+      {
+        "code": "42209",
+        "name": "対馬市",
+        "maxLevel": 1,
+        "meshCount": 1
+      }
+    ],
+    "meshCount": 1,
+    "levelCounts": {
+      "1": 1
+    }
+  },
+  {
+    "prefCode": "44",
+    "prefName": "大分県",
+    "maxLevel": 1,
+    "municipalities": [
+      {
+        "code": "44209",
+        "name": "豊後高田市",
+        "maxLevel": 1,
+        "meshCount": 6
+      },
+      {
+        "code": "44214",
+        "name": "国東市",
+        "maxLevel": 1,
+        "meshCount": 8
+      }
+    ],
+    "meshCount": 14,
+    "levelCounts": {
+      "1": 14
+    }
+  }
+]
