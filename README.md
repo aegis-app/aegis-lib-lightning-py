@@ -3,7 +3,7 @@
 雷活動度 (気象庁 雷ナウキャスト) の取り込みライブラリの Python 版。
 Node 版 `aegis-lib-lightning` の移植で、外部の開発者が自分の
 プログラムへ解析処理を組み込めるよう、両言語で同じ挙動を提供する
-(二言語方針は `../SPLIT-PLAN.md` 参照)。
+(二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)。
 
 - 変換 (`convert`): 対象時刻一覧 (targetTimes_N3.json) から thns の
   最新実況フレームを選び、PNG タイルを標準ライブラリの zlib で
